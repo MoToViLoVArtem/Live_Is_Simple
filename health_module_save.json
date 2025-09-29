@@ -1,0 +1,130 @@
+{
+  "player": {
+    "name": "Санжин",
+    "level": 3,
+    "exp": 50,
+    "exp_to_next_level": 144,
+    "health_stats": {
+      "strength": 14,
+      "endurance": 14,
+      "weight": 70.0,
+      "goal_weight": 65.0,
+      "last_workout": null
+    },
+    "currency": 210
+  },
+  "quests": [
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 25 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 25,
+      "exp_reward": 35,
+      "currency_reward": 10,
+      "completed": false,
+      "created_date": "2025-09-28T21:01:25.676623"
+    },
+    {
+      "title": "Силовые приседания",
+      "description": "Выполните 25 приседаний",
+      "exercise_type": "squats",
+      "target_count": 25,
+      "exp_reward": 40,
+      "currency_reward": 15,
+      "completed": false,
+      "created_date": "2025-09-28T21:01:25.676623"
+    }
+  ],
+  "completed_quests": [
+    {
+      "title": "Силовые приседания",
+      "description": "Выполните 15 приседаний",
+      "exercise_type": "squats",
+      "target_count": 15,
+      "exp_reward": 30,
+      "currency_reward": 15,
+      "completed": true,
+      "created_date": "2025-09-27T23:31:31.476523"
+    },
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 15 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 15,
+      "exp_reward": 25,
+      "currency_reward": 10,
+      "completed": true,
+      "created_date": "2025-09-27T23:31:31.476523"
+    },
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 15 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 15,
+      "exp_reward": 25,
+      "currency_reward": 10,
+      "completed": true,
+      "created_date": "2025-09-27T23:33:26.688374"
+    },
+    {
+      "title": "Силовые приседания",
+      "description": "Выполните 15 приседаний",
+      "exercise_type": "squats",
+      "target_count": 15,
+      "exp_reward": 30,
+      "currency_reward": 15,
+      "completed": true,
+      "created_date": "2025-09-27T23:33:26.688374"
+    },
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 20 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 20,
+      "exp_reward": 30,
+      "currency_reward": 10,
+      "completed": true,
+      "created_date": "2025-09-28T00:19:31.779371"
+    },
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 20 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 20,
+      "exp_reward": 30,
+      "currency_reward": 10,
+      "completed": true,
+      "created_date": "2025-09-28T01:27:10.741886"
+    },
+    {
+      "title": "Силовые приседания",
+      "description": "Выполните 20 приседаний",
+      "exercise_type": "squats",
+      "target_count": 20,
+      "exp_reward": 35,
+      "currency_reward": 15,
+      "completed": true,
+      "created_date": "2025-09-28T01:27:10.741886"
+    },
+    {
+      "title": "Силовые приседания",
+      "description": "Выполните 20 приседаний",
+      "exercise_type": "squats",
+      "target_count": 20,
+      "exp_reward": 35,
+      "currency_reward": 15,
+      "completed": true,
+      "created_date": "2025-09-28T20:56:31.591229"
+    },
+    {
+      "title": "Утренняя зарядка",
+      "description": "Сделайте 20 отжиманий",
+      "exercise_type": "pushups",
+      "target_count": 20,
+      "exp_reward": 30,
+      "currency_reward": 10,
+      "completed": true,
+      "created_date": "2025-09-28T20:56:31.591229"
+    }
+  ]
+}
